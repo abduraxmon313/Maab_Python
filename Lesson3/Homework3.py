@@ -216,51 +216,103 @@
 
 
 
-# ### Tuple Tasks
+# # ### Tuple Tasks
+# #
+# # # 1. **Count Occurrences**: Given a tuple and an element, find how many times the element appears in the tuple.
+# # t = (1, 2, 3, 2, 2)
+# # element = 2
+# # print(t.count(element))
 #
-# 1. **Count Occurrences**: Given a tuple and an element, find how many times the element appears in the tuple.
+# # 2. **Max Element**: From a given tuple, determine the largest element.
+# t = (1, 2, 3, 2, 2)
+# print(max(t))
+#
+# # 3. **Min Element**: From a given tuple, determine the smallest element.
+# t = (1, 2, 3, 2, 2)
+# print(min(t))
+#
+# # 4. **Check Element**: Given a tuple and an element, check if the element is present in the tuple.
+# t = (1, 2, 3, 2, 2)
+# element = 2
+# print(element in t)
+#
+# # 5. **First Element**: Access the first element of a tuple, considering what to return if the tuple is empty.
+# t = (1, 2, 3, 2, 2)
+# print(t[0] if t else None)
+#
+# # 6. **Last Element**: Access the last element of a tuple, considering what to return if the tuple is empty.
+# t = (1, 2, 3, 2, 2)
+# print(t[-1] if t else None)
+#
+# # 7. **Tuple Length**: Determine the number of elements in the tuple.
+# t = (1, 2, 3, 2, 2)
+# print(len(t))
+#
+# # 8. **Slice Tuple**: Create a new tuple that contains only the first three elements of the original tuple.
+# t = (1, 2, 3, 2, 2)
+# print(t[:3])
+#
+# # 9. **Concatenate Tuples**: Given two tuples, create a new tuple that combines both.
+# t1 = (1, 2)
+# t2 = (3, 4)
+# print(t1 + t2)
+#
+# # 10. **Check if Tuple is Empty**: Determine if a tuple has any elements.
+# t1 = ()
+# print(len(t1) == 0)
+#
+# # 11. **Get All Indices of Element**: Given a tuple and an element, find all the indices of that element in the tuple.
+# t = (1, 2, 3, 2, 4, 2)
+# element = 2
+# print([i for i in range(len(t))if element == t[i]])
 
 
-# 2. **Max Element**: From a given tuple, determine the largest element.
+# # 12. **Find Second Largest**: From a given tuple, find the second largest element.
+# t = (1, 5, 3, 9, 7)
+# print(sorted(t)[-2])
+#
+# # 13. **Find Second Smallest**: From a given tuple, find the second smallest element.
+# t = (1, 5, 3, 9, 7)
+# print(sorted(t)[1])
 
-# 3. **Min Element**: From a given tuple, determine the smallest element.
+# # 14. **Create a Single Element Tuple**: Create a tuple that contains a single specified element.
+# t = (5,)
+# print(t)
+#
+# # 15. **Convert List to Tuple**: Given a list, create a tuple containing the same elements.
+# lst = [1, 2, 3]
+# t = tuple(lst)
+# print(t)
+#
+# # 16. **Check if Tuple is Sorted**: Determine if the tuple is sorted in ascending order and return a boolean.
+# t = (1, 2, 3, 4)
+# print(t == tuple(sorted(t)))
 
-# 4. **Check Element**: Given a tuple and an element, check if the element is present in the tuple.
+# # 17. **Find Maximum of Subtuple**: Given a tuple, find the maximum element of a specified subtuple.
+# t = (1, 5, 3, 9, 7)
+# print(max(t[1:4]))
+#
+# # 18. **Find Minimum of Subtuple**: Given a tuple, find the minimum element of a specified subtuple.
+# t = (1, 5, 3, 9, 7)
+# print(min(t[1:4]))
 
-# 5. **First Element**: Access the first element of a tuple, considering what to return if the tuple is empty.
+# # 19. **Remove Element by Value**: Given a tuple and an element, create a new tuple that removes the first occurrence of that element.
+# t = (1, 2, 3, 2, 4)
+# element = 2
+# list(t).remove(element)
+# print(tuple(t))
 
-# 6. **Last Element**: Access the last element of a tuple, considering what to return if the tuple is empty.
-
-# 7. **Tuple Length**: Determine the number of elements in the tuple.
-
-# 8. **Slice Tuple**: Create a new tuple that contains only the first three elements of the original tuple.
-
-# 9. **Concatenate Tuples**: Given two tuples, create a new tuple that combines both.
-
-# 10. **Check if Tuple is Empty**: Determine if a tuple has any elements.
-
-# 11. **Get All Indices of Element**: Given a tuple and an element, find all the indices of that element in the tuple.
-
-# 12. **Find Second Largest**: From a given tuple, find the second largest element.
-
-# 13. **Find Second Smallest**: From a given tuple, find the second smallest element.
-
-
-# 14. **Create a Single Element Tuple**: Create a tuple that contains a single specified element.
-
-# 15. **Convert List to Tuple**: Given a list, create a tuple containing the same elements.
-
-# 16. **Check if Tuple is Sorted**: Determine if the tuple is sorted in ascending order and return a boolean.
-
-# 17. **Find Maximum of Subtuple**: Given a tuple, find the maximum element of a specified subtuple.
-
-# 18. **Find Minimum of Subtuple**: Given a tuple, find the minimum element of a specified subtuple.
-
-# 19. **Remove Element by Value**: Given a tuple and an element, create a new tuple that removes the first occurrence of that element.
-
-# 20. **Create Nested Tuple**: Create a new tuple that contains subtuples, where each subtuple contains specified elements from the original tuple.
+# # 20. **Create Nested Tuple**: Create a new tuple that contains subtuples, where each subtuple contains specified elements from the original tuple.
+# t = (1, 2, 3, 2, 4)
+# ass = 2
+# nested = tuple(t[i:i+ass] for i in range(0, len(t), ass))
+# print(nested)
 
 # 21. **Repeat Elements**: Given a tuple and a number, create a new tuple where each element is repeated that number of times.
+t = (1, 2, 3)
+n = 3
+result = tuple(x for x in t for i in range(n))
+print(result)
 
 # 22. **Create Range Tuple**: Create a tuple of numbers in a specified range (e.g., from 1 to 10).
 
@@ -269,8 +321,10 @@
 # 24. **Check Palindrome**: Given a tuple, check if the tuple is a palindrome (reads the same forwards and backwards).
 
 # 25. **Get Unique Elements**: Given a tuple, create a new tuple that contains only the unique elements while maintaining the original order.
-#
-#
+
+
+
+
 # ### Set Tasks
 #
 # 1. **Union of Sets**: Given two sets, create a new set that contains all unique elements from both sets.
