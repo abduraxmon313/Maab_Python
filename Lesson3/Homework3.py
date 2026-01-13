@@ -308,120 +308,253 @@
 # nested = tuple(t[i:i+ass] for i in range(0, len(t), ass))
 # print(nested)
 
-# 21. **Repeat Elements**: Given a tuple and a number, create a new tuple where each element is repeated that number of times.
-t = (1, 2, 3)
-n = 3
-result = tuple(x for x in t for i in range(n))
-print(result)
-
-# 22. **Create Range Tuple**: Create a tuple of numbers in a specified range (e.g., from 1 to 10).
-
-# 23. **Reverse Tuple**: Create a new tuple that contains the elements of the original tuple in reverse order.
-
-# 24. **Check Palindrome**: Given a tuple, check if the tuple is a palindrome (reads the same forwards and backwards).
-
-# 25. **Get Unique Elements**: Given a tuple, create a new tuple that contains only the unique elements while maintaining the original order.
+# # 21. **Repeat Elements**: Given a tuple and a number, create a new tuple where each element is repeated that number of times.
+# t = (1, 2, 3)
+# n = 3
+# result = tuple(x for x in t for i in range(n))
+# print(result)
+#
+# # 22. **Create Range Tuple**: Create a tuple of numbers in a specified range (e.g., from 1 to 10).
+# range_tuple = tuple(range(1, 11))
+# print(range_tuple)
+#
+#
+# # 23. **Reverse Tuple**: Create a new tuple that contains the elements of the original tuple in reverse order.
+# t = (1, 2, 3, 4, 5)
+# reversed_tuple = t[::-1]
+# print(reversed_tuple)
+#
+# # 24. **Check Palindrome**: Given a tuple, check if the tuple is a palindrome (reads the same forwards and backwards).
+# t = (1, 2, 3, 2, 1)
+#
+# if t == t[::-1]:
+#     print(True)
+# else:
+#     print(False)
+#
+# # 25. **Get Unique Elements**: Given a tuple, create a new tuple that contains only the unique elements while maintaining the original order.
+# t = (1, 2, 2, 3, 1, 4)
+# unique = []
+#
+# for item in t:
+#     if item not in unique:
+#         unique.append(item)
+#
+# unique_tuple = tuple(unique)
+# print(unique_tuple)
 
 
 
 
 # ### Set Tasks
 #
-# 1. **Union of Sets**: Given two sets, create a new set that contains all unique elements from both sets.
+# # 1. **Union of Sets**: Given two sets, create a new set that contains all unique elements from both sets.
+# a = {1, 2, 3}
+# b = {3, 4, 5}
+# print(a|b)
 
 # 2. **Intersection of Sets**: Given two sets, create a new set that contains elements common to both sets.
+# a = {1, 2, 3}
+# b = {3, 4, 5}
+# print(a&b)
 
 # 3. **Difference of Sets**: Given two sets, create a new set with elements from the first set that are not in the second.
+# a = {1, 2, 3}
+# b = {3, 4, 5}
+# print(a-b)
 
-# 4. **Check Subset**: Given two sets, check if one set is a subset of the other.
-
-# 5. **Check Element**: Given a set and an element, check if the element exists in the set.
-
-# 6. **Set Length**: Determine the number of unique elements in a set.
-
-# 7. **Convert List to Set**: Given a list, create a new set that contains only the unique elements from that list.
-
-# 8. **Remove Element**: Given a set and an element, remove the element if it exists.
-
-# 9. **Clear Set**: Create a new empty set from an existing set.
-
-# 10. **Check if Set is Empty**: Determine if a set has any elements.
-
-# 11. **Symmetric Difference**: Given two sets, create a new set that contains elements that are in either set but not in both.
-
-# 12. **Add Element**: Given a set and an element, add the element to the set if it is not already present.
-
-# 13. **Pop Element**: Given a set, remove and return an arbitrary element from the set.
-
-# 14. **Find Maximum**: From a given set of numbers, find the maximum element.
-
-# 15. **Find Minimum**: From a given set of numbers, find the minimum element.
-
-# 16. **Filter Even Numbers**: Given a set of integers, create a new set that contains only the even numbers.
-
-# 17. **Filter Odd Numbers**: Given a set of integers, create a new set that contains only the odd numbers.
-
-# 18. **Create a Set of a Range**: Create a set of numbers in a specified range (e.g., from 1 to 10).
-
-# 19. **Merge and Deduplicate**: Given two lists, create a new set that merges both lists and removes duplicates.
-
-# 20. **Check Disjoint Sets**: Given two sets, check if they have no elements in common.
-
-# 21. **Remove Duplicates from a List**: Given a list, create a set from it to remove duplicates, then convert back to a list.
-
-# 22. **Count Unique Elements**: Given a list, determine the count of unique elements using a set.
-
-# 23. **Generate Random Set**: Create a set with a specified number of random integers within a certain range.
+# # 4. **Check Subset**: Given two sets, check if one set is a subset of the other.
+# x = {1, 2}
+# y = {1, 2, 3}
+# print(x.issubset(y))
 #
+# # 5. **Check Element**: Given a set and an element, check if the element exists in the set.
+# s = {1, 2, 3}
+# print(2 in s)
+# # 6. **Set Length**: Determine the number of unique elements in a set.
+# print(len(s))
+# # 7. **Convert List to Set**: Given a list, create a new set that contains only the unique elements from that list.
+# lst = [1, 2, 2, 3]
+# print(set(lst))
 #
+# # 8. **Remove Element**: Given a set and an element, remove the element if it exists.
+# s = {1, 2, 3}
+# s.discard(2)
+# print(s)
+# # 9. **Clear Set**: Create a new empty set from an existing set.
+# s = {1, 2}
+# s.clear()
+# print(s)
+#
+# # 10. **Check if Set is Empty**: Determine if a set has any elements.
+# print(len(s) == 0)
+# # 11. **Symmetric Difference**: Given two sets, create a new set that contains elements that are in either set but not in both.
+# a = {1, 2, 3}
+# b = {3, 4}
+# print(a ^ b)
+# # 12. **Add Element**: Given a set and an element, add the element to the set if it is not already present.
+# s = {1, 2}
+# s.add(3)
+# print(s)
+# # 13. **Pop Element**: Given a set, remove and return an arbitrary element from the set.
+# s = {1, 2, 3}
+# x = s.pop()
+# print(x, s)
+# # 14. **Find Maximum**: From a given set of numbers, find the maximum element.
+# s = {5, 2, 9}
+# print(max(s))
+# # 15. **Find Minimum**: From a given set of numbers, find the minimum element.
+# print(min(s))
+# # 16. **Filter Even Numbers**: Given a set of integers, create a new set that contains only the even numbers.
+# s = {1, 2, 3, 4, 5}
+# print({x for x in s if x % 2 == 0})
+# # 17. **Filter Odd Numbers**: Given a set of integers, create a new set that contains only the odd numbers.
+# print({x for x in s if x % 2 != 0})
+# # 18. **Create a Set of a Range**: Create a set of numbers in a specified range (e.g., from 1 to 10).
+# print(set(range(1, 11)))
+# # 19. **Merge and Deduplicate**: Given two lists, create a new set that merges both lists and removes duplicates.
+# a = [1, 2, 3]
+# b = [3, 4, 5]
+# print(set(a + b))
+# # 20. **Check Disjoint Sets**: Given two sets, check if they have no elements in common.
+# a = {1, 2}
+# b = {3, 4}
+# print(a.isdisjoint(b))
+# # 21. **Remove Duplicates from a List**: Given a list, create a set from it to remove duplicates, then convert back to a list.
+# lst = [1, 1, 2, 3]
+# print(list(set(lst)))
+# # 22. **Count Unique Elements**: Given a list, determine the count of unique elements using a set.
+# print(len(set(lst)))
+# # 23. **Generate Random Set**: Create a set with a specified number of random integers within a certain range.
+# import random
+# s = set(random.randint(1, 10) for _ in range(5))
+# print(s)
+# #
 # ### Dictionary Tasks
 #
-# 1. **Get Value**: Given a dictionary and a key, retrieve the associated value, considering what to return if the key doesn’t exist.
+# # 1. **Get Value**: Given a dictionary and a key, retrieve the associated value, considering what to return if the key doesn’t exist.
+# my_dict = {"a": 1, "b": 2}
+# key = "c"
+#
+# print(my_dict.get(key, "not found"))
 
-# 2. **Check Key**: Given a dictionary and a key, check if the key is present in the dictionary.
 
-# 3. **Count Keys**: Determine the number of keys in the dictionary.
+# # 2. **Check Key**: Given a dictionary and a key, check if the key is present in the dictionary.
+# my_dict = {"a": 1, "b": 2}
+# key = "a"
+# print(key in my_dict)
 
-# 4. **Get All Keys**: Create a list that contains all the keys in the dictionary.
+# # 3. **Count Keys**: Determine the number of keys in the dictionary.
+# my_dict = {"a": 1, "b": 2}
+# print(len(my_dict))
+#
+# # 4. **Get All Keys**: Create a list that contains all the keys in the dictionary.
+# my_dict = {"a": 1, "b": 2}
+# print(list(my_dict.keys()))
 
-# 5. **Get All Values**: Create a list that contains all the values in the dictionary.
+# # 5. **Get All Values**: Create a list that contains all the values in the dictionary.
+# my_dict = {"a": 1, "b": 2}
+# print(list(my_dict.values()))
 
-# 6. **Merge Dictionaries**: Given two dictionaries, create a new dictionary that combines both.
+# # 6. **Merge Dictionaries**: Given two dictionaries, create a new dictionary that combines both.
+# d1 = {"a": 1}
+# d2 = {"b": 2}
+# print(d1 | d2)
 
-# 7. **Remove Key**: Given a dictionary and a key, remove the key if it exists, handling the case if it doesn’t.
+# # 7. **Remove Key**: Given a dictionary and a key, remove the key if it exists, handling the case if it doesn’t.
+# my_dict = {"a": 1, "b": 2}
+# print(my_dict.pop("c","not found"))
 
-# 8. **Clear Dictionary**: Create a new empty dictionary.
+# # 8. **Clear Dictionary**: Create a new empty dictionary.
+# my_dict = {}
+# print(my_dict)
 
-# 9. **Check if Dictionary is Empty**: Determine if a dictionary has any elements.
+# # 9. **Check if Dictionary is Empty**: Determine if a dictionary has any elements.
+# my_dict = {}
+# print(len(my_dict) == 0)
 
-# 10. **Get Key-Value Pair**: Given a dictionary and a key, retrieve the key-value pair if the key exists.
+# # 10. **Get Key-Value Pair**: Given a dictionary and a key, retrieve the key-value pair if the key exists.
+# my_dict = {"a": 1, "b": 2}
+# key = "b"
+# print(key, my_dict[key])
 
-# 11. **Update Value**: Given a dictionary, update the value for a specified key.
+# # 11. **Update Value**: Given a dictionary, update the value for a specified key.
+# my_dict = {"a": 1, "b": 2}
+# key = "b"
+# value = 45
+# my_dict[key] = value
+# print(my_dict)
+#
+# # 12. **Count Value Occurrences**: Given a dictionary, count how many times a specific value appears across the keys.
+# my_dict = {"a": 2, "b": 1, "c": 2}
+# value = 2
+# print(list(my_dict.values()).count(value))
 
-# 12. **Count Value Occurrences**: Given a dictionary, count how many times a specific value appears across the keys.
+# # 13. **Invert Dictionary**: Given a dictionary, create a new dictionary that swaps keys and values.
+# my_dict = {"a": 1, "b": 2, "c": 3}
+# new_dict = {y: x for x, y in my_dict.items()}
+# print(new_dict)
 
-# 13. **Invert Dictionary**: Given a dictionary, create a new dictionary that swaps keys and values.
+# # 14. **Find Keys with Value**: Given a dictionary and a value, create a list of all keys that have that value.
+# my_dict = {"a": 1, "b": 2, "c": 2}
+# value = 2
+# print([x for x,y in my_dict.items() if y==value])
 
-# 14. **Find Keys with Value**: Given a dictionary and a value, create a list of all keys that have that value.
+# # 15. **Create a Dictionary from Lists**: Given two lists (one of keys and one of values), create a dictionary that pairs them.
+# keys = ["a", "b", "c"]
+# values = [1, 2, 3]
+#
+# dicttt = dict(zip(keys, values))
+# print(dicttt)
 
-# 15. **Create a Dictionary from Lists**: Given two lists (one of keys and one of values), create a dictionary that pairs them.
+# # 16. **Check for Nested Dictionaries**: Given a dictionary, check if any values are also dictionaries.
+# my_dict = {"a": 1, "b": {"x": 10}}
+# # has_nested = any(isinstance(x, dict) for x in my_dict.values())
+# has_nested = any(type(x) == dict for x in my_dict.values())
+# print(has_nested)
 
-# 16. **Check for Nested Dictionaries**: Given a dictionary, check if any values are also dictionaries.
+# # 17. **Get Nested Value**: Given a nested dictionary, retrieve a value from within one of the inner dictionaries.
+# my_dict = {"a": {"x": 10, "y": 20}}
+# print(my_dict["a"]["y"])
+#
+# # 18. **Create Default Dictionary**: Create a dictionary that provides a default value for missing keys.
+# my_dict = {}
+# print(my_dict.get("age", 18))
 
-# 17. **Get Nested Value**: Given a nested dictionary, retrieve a value from within one of the inner dictionaries.
+# # 19. **Count Unique Values**: Given a dictionary, determine the number of unique values it contains.
+# my_dict = {"a": 1, "b": 2, "c": 1}
+# print(len(set(my_dict.values())))
 
-# 18. **Create Default Dictionary**: Create a dictionary that provides a default value for missing keys.
+# # 20. **Sort Dictionary by Key**: Create a new dictionary sorted by keys.
+# my_dict = {"b": 2, "a": 1, "c": 3}
+# print(sorted(my_dict.items()))
 
-# 19. **Count Unique Values**: Given a dictionary, determine the number of unique values it contains.
+# # 21. **Sort Dictionary by Value**: Create a new dictionary sorted by values.
+# my_dict = {"a": 3, "b": 1, "c": 2}
+# sorted_dict = dict(sorted(my_dict.items(), key=lambda x: x[1]))
+# print(sorted_dict)
+#
+# # 22. **Filter by Value**: Given a dictionary, create a new dictionary that only includes items with values that meet a certain condition.
+# my_dict = {"a": 1, "b": 3, "c": 2}
+# filtered = {k: v for k, v in my_dict.items() if v > 2}
+# print(filtered)
+#
+# # 23. **Check for Common Keys**: Given two dictionaries, check if they have any keys in common.
+# d1 = {"a": 1, "b": 2}
+# d2 = {"b": 3, "c": 4}
+#
+# common = set(d1) & set(d2)
+# print(bool(common))
+#
+#
+# # 24. **Create Dictionary from Tuple**: Given a tuple of key-value pairs, create a dictionary from it.
+# pairs = (("a", 1), ("b", 2))
+# result = dict(pairs)
+# print(result)
+#
+#
+# # 25. **Get the First Key-Value Pair**: Retrieve the first key-value pair from a dictionary.
+# my_dict = {"a": 1, "b": 2}
+# first_item = next(iter(my_dict.items()))
+# print(first_item)
 
-# 20. **Sort Dictionary by Key**: Create a new dictionary sorted by keys.
-
-# 21. **Sort Dictionary by Value**: Create a new dictionary sorted by values.
-
-# 22. **Filter by Value**: Given a dictionary, create a new dictionary that only includes items with values that meet a certain condition.
-
-# 23. **Check for Common Keys**: Given two dictionaries, check if they have any keys in common.
-
-# 24. **Create Dictionary from Tuple**: Given a tuple of key-value pairs, create a dictionary from it.
-
-# 25. **Get the First Key-Value Pair**: Retrieve the first key-value pair from a dictionary.
